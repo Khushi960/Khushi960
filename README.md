@@ -30,7 +30,7 @@ B.Tech CSE (AI & DS) student at MIT-WPU, Pune. I build AI and data products, and
 ![snake](https://raw.githubusercontent.com/Khushi960/Khushi960/output/github-snake.svg)
 
 ### 📫 Connect
-[LinkedIn](https://linkedin.com/in/YOUR-LINK) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/khushi-shirbhate/) 
 
 <!--
 **Khushi960/Khushi960** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
